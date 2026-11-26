@@ -41,7 +41,6 @@ DOMAIN,api.translate.apple.com
 DOMAIN,api.translation.apple.com
 DOMAIN,app-analytics-services.com
 DOMAIN,app-events.infoapps.apple.com
-DOMAIN,app-measurement.com
 DOMAIN,app-site-association.cdn-apple.com
 DOMAIN,app-site-association.networking.apple
 DOMAIN,apple-intelligence.apple.com
@@ -238,7 +237,6 @@ DOMAIN,xcodebuild.apple.com
 DOMAIN,xp.apple.com
 DOMAIN-SUFFIX,aaplimg.com
 DOMAIN-SUFFIX,app-analytics-services.com
-DOMAIN-SUFFIX,app-measurement.com
 DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN-SUFFIX,apple-dns.net
 DOMAIN-SUFFIX,apple-livephotoskit.com
