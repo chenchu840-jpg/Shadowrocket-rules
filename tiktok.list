@@ -1,7 +1,3 @@
-USER-AGENT,*Cronet Mobile/15E148*
-USER-AGENT,Mozilla/*AppleWebKit/*Cronet Mobile/*Safari/*
-USER-AGENT,Musical.ly*
-USER-AGENT,TikTok*
 DOMAIN,20887137p.rfihub.com
 DOMAIN,a.rfihub.com
 DOMAIN,aggr16-normal.tiktokv.com
@@ -82,9 +78,13 @@ DOMAIN-SUFFIX,ttlivecdn.com
 DOMAIN-SUFFIX,ttlivecdn.net
 DOMAIN-SUFFIX,ttwebview.com
 DOMAIN-SUFFIX,ttwstatic.com
-DOMAIN-KEYWORD,musical.ly
-DOMAIN-KEYWORD,tiktok
-DOMAIN-KEYWORD,ttlive
+USER-AGENT,*Cronet Mobile/15E148*
+USER-AGENT,Mozilla/*AppleWebKit/*Cronet Mobile/*Safari/*
+USER-AGENT,Musical.ly*
+USER-AGENT,TikTok*
 DOMAIN-WILDCARD,*.tiktokcdn-us.com
 DOMAIN-WILDCARD,*.tiktokv.us
 DOMAIN-WILDCARD,*tiktokcdn-us.com
+DOMAIN-KEYWORD,musical.ly
+DOMAIN-KEYWORD,tiktok
+DOMAIN-KEYWORD,ttlive

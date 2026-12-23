@@ -1,4 +1,3 @@
-USER-AGENT,Bing*
 DOMAIN,account.live.com
 DOMAIN,account.microsoft.com
 DOMAIN,arc.msn.com
@@ -93,3 +92,4 @@ DOMAIN-SUFFIX,substrate.office.com
 DOMAIN-SUFFIX,teams.live.com
 DOMAIN-SUFFIX,teams.microsoft.com
 DOMAIN-SUFFIX,wns.windows.com
+USER-AGENT,Bing*

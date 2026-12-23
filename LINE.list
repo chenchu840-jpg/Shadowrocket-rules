@@ -1,4 +1,4 @@
-USER-AGENT,Line*
+IP-ASN,38631,no-resolve
 DOMAIN,access.line.me
 DOMAIN,ads.as.criteo.com
 DOMAIN,ads.rubiconproject.com
@@ -107,7 +107,6 @@ DOMAIN,tlx.3lift.com
 DOMAIN,api.w.inmobi.com
 DOMAIN,prebid.media.net
 DOMAIN,htlb.casalemedia.com
-DOMAIN-WILDCARD,*safeframe.googlesyndication.com
 DOMAIN-SUFFIX,smaato.net
 DOMAIN-SUFFIX,target.com
 DOMAIN-SUFFIX,outbrain.com
@@ -181,4 +180,5 @@ DOMAIN-SUFFIX,stickershop.line-scdn.net
 DOMAIN-SUFFIX,taboola.com
 DOMAIN-SUFFIX,taboolanews.com
 DOMAIN-SUFFIX,today.line.me
-IP-ASN,38631,no-resolve
+USER-AGENT,Line*
+DOMAIN-WILDCARD,*safeframe.googlesyndication.com

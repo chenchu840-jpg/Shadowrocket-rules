@@ -1,6 +1,4 @@
-USER-AGENT,Twitter*
 DOMAIN,grok-v2.x.ai
-USER-AGENT,X*
 DOMAIN,abs.twimg.com
 DOMAIN,ads-api.twitter.com
 DOMAIN,api-stream.twitter.com
@@ -37,3 +35,5 @@ DOMAIN-SUFFIX,twitter.com
 DOMAIN-SUFFIX,twitterstat.us
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,x.com
+USER-AGENT,Twitter*
+USER-AGENT,X*

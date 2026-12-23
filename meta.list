@@ -1,4 +1,3 @@
-USER-AGENT,*FBAN/FBIOS*
 DOMAIN,api.facebook.com
 DOMAIN,api.whatsapp.net
 DOMAIN,chat-e2ee.facebook.com
@@ -102,5 +101,6 @@ DOMAIN-SUFFIX,whatsapp.biz
 DOMAIN-SUFFIX,whatsapp.com
 DOMAIN-SUFFIX,whatsapp.net
 DOMAIN-SUFFIX,whatsapp.org
+USER-AGENT,*FBAN/FBIOS*
 DOMAIN-WILDCARD,*netseer-ipaddr-assoc.xy.fbcdn.net
 DOMAIN-WILDCARD,*netseer-ipaddr-assoc.xz.fbcdn.net
