@@ -289,16 +289,3 @@ DOMAIN-WILDCARD,clients*.google.com
 DOMAIN-WILDCARD,encrypted-tbn*.gstatic.com
 DOMAIN-WILDCARD,gvt*.com
 DOMAIN-WILDCARD,lh*.googleusercontent.com
-DOMAIN-KEYWORD,gmail
-DOMAIN-KEYWORD,google
-DOMAIN-KEYWORD,googleapis
-DOMAIN-KEYWORD,googleusercontent
-DOMAIN-KEYWORD,gstatic
-DOMAIN-KEYWORD,gvt
-DOMAIN-KEYWORD,translate
-DOMAIN-KEYWORD,anthropic
-DOMAIN-KEYWORD,claude
-DOMAIN-KEYWORD,gemini
-DOMAIN-KEYWORD,google.com
-DOMAIN-KEYWORD,googleapis.com
-DOMAIN-KEYWORD,waze.com

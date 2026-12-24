@@ -166,11 +166,3 @@ DOMAIN-SUFFIX,znekzgilk8qdk63sn-ocbc.siteintercept.qualtrics.com
 USER-AGENT,IMSDK_Plus*
 USER-AGENT,RequestSource*
 DOMAIN-WILDCARD,promote-image-*.cos.accelerate.myqcloud.com
-DOMAIN-KEYWORD,eum-client
-DOMAIN-KEYWORD,futuclearing
-DOMAIN-KEYWORD,futuhk
-DOMAIN-KEYWORD,futunn
-DOMAIN-KEYWORD,futusg
-DOMAIN-KEYWORD,moomoo
-DOMAIN-KEYWORD,starryblu.com
-DOMAIN-KEYWORD,ocbc.com

@@ -207,5 +207,3 @@ USER-AGENT,QQ*
 USER-AGENT,*AppleWebKit/*Mobile/*MicroMessenger/*NetType/*Language/*
 USER-AGENT,Mozilla/*AppleWebKit/*Mobile/*MicroMessenger/*NetType/*Language/zh_HK
 DOMAIN-WILDCARD,wx*.qq.com
-DOMAIN-KEYWORD,baowu
-DOMAIN-KEYWORD,wxgateway.com

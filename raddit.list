@@ -47,6 +47,3 @@ DOMAIN-SUFFIX,redditstatic.com
 DOMAIN-SUFFIX,reddituploads.com
 DOMAIN-SUFFIX,sng.link
 USER-AGENT,Reddit*
-DOMAIN-KEYWORD,reddit
-DOMAIN-KEYWORD,redd.it
-DOMAIN-KEYWORD,reddit.com

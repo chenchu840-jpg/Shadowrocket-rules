@@ -109,5 +109,3 @@ USER-AGENT,Mozilla/*AppleWebKit/*Mobile/*[FBAN/*FBDV/*FBMD/*FBSN/*FBSV/*FBSS/*FB
 USER-AGENT,Mozilla/*AppleWebKit/*Mobile/*[FBAN/FBIOS;FBDV/*FBMD/*FBSN/iOS;FBSV/*FBSS/*FBID/phone;FBLC/en_US;FBOP/5]
 DOMAIN-WILDCARD,*netseer-ipaddr-assoc.xy.fbcdn.net
 DOMAIN-WILDCARD,*netseer-ipaddr-assoc.xz.fbcdn.net
-DOMAIN-KEYWORD,facebook
-DOMAIN-KEYWORD,instagram

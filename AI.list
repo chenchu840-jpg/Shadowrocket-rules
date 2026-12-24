@@ -92,5 +92,3 @@ DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,openaicom.imgix.net
 USER-AGENT,ChatGPT*
 USER-AGENT,OpenAI*
-DOMAIN-KEYWORD,chatgpt
-DOMAIN-KEYWORD,openai

@@ -112,7 +112,3 @@ USER-AGENT,Mozilla/*AppleWebKit/*Mobile/* Safari/*
 DOMAIN-WILDCARD,*.tiktokcdn-us.com
 DOMAIN-WILDCARD,*.tiktokv.us
 DOMAIN-WILDCARD,*tiktokcdn-us.com
-DOMAIN-KEYWORD,musical.ly
-DOMAIN-KEYWORD,tiktok
-DOMAIN-KEYWORD,ttlive
-DOMAIN-KEYWORD,capcut

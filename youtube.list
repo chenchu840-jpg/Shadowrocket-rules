@@ -82,7 +82,3 @@ DOMAIN-WILDCARD,*.googlevideo.com
 DOMAIN-WILDCARD,i*.ytimg.com
 DOMAIN-WILDCARD,yt*.ggpht.com
 DOMAIN-WILDCARD,yt*.googleusercontent.com
-DOMAIN-KEYWORD,youtube
-DOMAIN-KEYWORD,googlevideo
-DOMAIN-KEYWORD,youtubei
-DOMAIN-KEYWORD,ggpht.com

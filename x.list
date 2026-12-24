@@ -42,4 +42,3 @@ USER-AGENT,X*
 USER-AGENT,Twitter/*CFNetwork/*Darwin/*
 DOMAIN-WILDCARD,*.ingest.us.sentry.io
 DOMAIN-WILDCARD,*.lambda-url.us-east-1.on.aws
-DOMAIN-KEYWORD,twitter

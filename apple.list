@@ -305,15 +305,3 @@ DOMAIN-WILDCARD,gspe*-*-cn-ssl.ls.apple.com
 DOMAIN-WILDCARD,gspe*-cn-ssl.ls.apple.com
 DOMAIN-WILDCARD,gspe*-ssl.ls.apple.com
 DOMAIN-WILDCARD,p*-caldav.icloud.com
-DOMAIN-KEYWORD,apple
-DOMAIN-KEYWORD,apple.com.edgekey.net
-DOMAIN-KEYWORD,generativemodels
-DOMAIN-KEYWORD,guzzoni
-DOMAIN-KEYWORD,icloud
-DOMAIN-KEYWORD,itunes
-DOMAIN-KEYWORD,mesu
-DOMAIN-KEYWORD,mzstatic
-DOMAIN-KEYWORD,smoot
-DOMAIN-KEYWORD,apple.com
-DOMAIN-KEYWORD,icloud.com
-DOMAIN-KEYWORD,mzstatic.com
