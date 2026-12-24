@@ -8,7 +8,6 @@ DOMAIN,communication-app.ifastgb.com
 DOMAIN,communication-services-igb-ai-cs-prod.uk.communication.azure.com
 DOMAIN,docs.wise.com
 DOMAIN,ep1.facebook.com
-DOMAIN,ep2.facebook.com
 DOMAIN,ep3.facebook.com
 DOMAIN,eu01-cdn.zimperium.com
 DOMAIN,eu01.zimperium.com
@@ -27,6 +26,10 @@ DOMAIN,wise.com
 DOMAIN,www.ifastgb.com
 DOMAIN,www.msftncsi.com
 DOMAIN,www.wise.com
+DOMAIN,open-sea.alipayplus.com
+DOMAIN,gw.alipay.com
+DOMAIN,dust.fra-01.braze.eu
+DOMAIN,token.safebrowsing.apple
 DOMAIN-SUFFIX,fsmone.com
 DOMAIN-SUFFIX,fundsupermart.com
 DOMAIN-SUFFIX,ifastcorp.com
@@ -41,3 +44,6 @@ DOMAIN-SUFFIX,wise.com
 DOMAIN-SUFFIX,wise.help
 DOMAIN-SUFFIX,wise.tech
 DOMAIN-SUFFIX,zimperium.com
+DOMAIN-KEYWORD,azure.com
+DOMAIN-KEYWORD,ifastgb.com
+DOMAIN-KEYWORD,wise

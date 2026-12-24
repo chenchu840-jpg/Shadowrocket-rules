@@ -2,11 +2,14 @@
 
 ## 🔗 所有规则文件的 Raw 链接
 
+[查看 RULE-SET.conf 引用示例](RULE-SET.conf)。片段包含两个仓库的策略绑定和优先匹配的例外。沿用已有的订阅地址时，无需重复添加。
+
 ### 📥 直接复制使用
 
 ```
 https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/AI.list
 https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/apple.list
+https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/GITHUB.list
 https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/google.list
 https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/meta.list
 https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/Microsoft.list
@@ -30,6 +33,7 @@ https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/x.list
 |---------|---------|
 | AI.list | https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/AI.list |
 | apple.list | https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/apple.list |
+| GITHUB.list | https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/GITHUB.list |
 | google.list | https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/google.list |
 | meta.list | https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/meta.list |
 | Microsoft.list | https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/Microsoft.list |
@@ -48,4 +52,4 @@ https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/x.list
 
 ---
 
-**最后更新**: 2026-09-05
+**最后更新**: 2026-12-24

@@ -1,3 +1,6 @@
+IP-ASN,11983,no-resolve
+IP-ASN,60068,no-resolve
+IP-ASN,396986,no-resolve
 DOMAIN,20887137p.rfihub.com
 DOMAIN,a.rfihub.com
 DOMAIN,aggr16-normal.tiktokv.com
@@ -52,6 +55,25 @@ DOMAIN,www.cnn.com
 DOMAIN,www.dominos.com
 DOMAIN,www.juicer.io
 DOMAIN,www.orbitgum.com
+DOMAIN,tps-dn-uw1.doubleverify.com
+DOMAIN,maestro-uw1.tps.dv.tech
+DOMAIN,fw.adsafeprotected.com
+DOMAIN,jsconfig.adsafeprotected.com
+DOMAIN,tps.doubleverify.com
+DOMAIN,ismmyx.cdn-settings.appsflyersdk.com
+DOMAIN,maestro-ae1.tps.dv.tech
+DOMAIN,p16-vimo-useast5.capcutcdn-us.com
+DOMAIN,capcutcdn-us.com
+DOMAIN,ismmyx.skadsdkless.appsflyersdk.com
+DOMAIN,ismmyx.launches.appsflyersdk.com
+DOMAIN,v16-capcut.capcutcdn-us.com
+DOMAIN,ojozrj.skadsdk.appsflyersdk.com
+DOMAIN,v16m.tiktokcdn-us.com
+DOMAIN,ojozrj.launches.appsflyersdk.com
+DOMAIN,sf16.tiktokcdn-us.com
+DOMAIN,v19.tiktokcdn-us.com
+DOMAIN,v45.tiktokcdn-us.com
+DOMAIN,tps-dn-ae1.doubleverify.com
 DOMAIN-SUFFIX,byteintlapi.com
 DOMAIN-SUFFIX,byteoversea.com
 DOMAIN-SUFFIX,byteoversea.net
@@ -78,13 +100,19 @@ DOMAIN-SUFFIX,ttlivecdn.com
 DOMAIN-SUFFIX,ttlivecdn.net
 DOMAIN-SUFFIX,ttwebview.com
 DOMAIN-SUFFIX,ttwstatic.com
+DOMAIN-SUFFIX,capcutstatic.com
+DOMAIN-SUFFIX,us.com
+DOMAIN-SUFFIX,oci.oraclecloud.com
 USER-AGENT,*Cronet Mobile/15E148*
 USER-AGENT,Mozilla/*AppleWebKit/*Cronet Mobile/*Safari/*
 USER-AGENT,Musical.ly*
 USER-AGENT,TikTok*
+USER-AGENT,Mozilla/* AppleWebKit/* Cronet Mobile/* Safari/*
+USER-AGENT,Mozilla/*AppleWebKit/*Mobile/* Safari/*
 DOMAIN-WILDCARD,*.tiktokcdn-us.com
 DOMAIN-WILDCARD,*.tiktokv.us
 DOMAIN-WILDCARD,*tiktokcdn-us.com
 DOMAIN-KEYWORD,musical.ly
 DOMAIN-KEYWORD,tiktok
 DOMAIN-KEYWORD,ttlive
+DOMAIN-KEYWORD,capcut

@@ -12,7 +12,6 @@ DOMAIN,i.postimg.cc
 DOMAIN,imagine-public.x.ai
 DOMAIN,livekit.grok.com
 DOMAIN,media.x.ai
-DOMAIN,pbs.twimg.com
 DOMAIN,probe.twitter.com
 DOMAIN,sdk.iad-04.braze.com
 DOMAIN,twitter.com
@@ -23,6 +22,9 @@ DOMAIN,x1.tttizi.com
 DOMAIN,zshvu6.cdn-settings.appsflyersdk.com
 DOMAIN,zshvu6.inapps.appsflyersdk.com
 DOMAIN,zshvu6.launches.appsflyersdk.com
+DOMAIN,api2.cursor.sh
+DOMAIN,cursor.com
+DOMAIN,api.origin.cursor.com
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,netlify.app
@@ -37,3 +39,7 @@ DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,x.com
 USER-AGENT,Twitter*
 USER-AGENT,X*
+USER-AGENT,Twitter/*CFNetwork/*Darwin/*
+DOMAIN-WILDCARD,*.ingest.us.sentry.io
+DOMAIN-WILDCARD,*.lambda-url.us-east-1.on.aws
+DOMAIN-KEYWORD,twitter

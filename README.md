@@ -20,12 +20,15 @@ https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/google.
 
 ## 📋 规则列表
 
+[查看 RULE-SET.conf 引用示例](RULE-SET.conf)。片段包含两个仓库的策略绑定和优先匹配的例外。沿用已有的订阅地址时，无需重复添加。
+
 ### 🌐 CDN 加速版本（备选方案）
 
 | 规则名称 | CDN 链接 | Raw 链接 |
 |---------|--------|--------|
 | **AI.list** | https://cdn.jsdelivr.net/gh/chenchu840-jpg/Shadowrocket-rules@main/AI.list | [Raw](https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/AI.list) |
 | **apple.list** | https://cdn.jsdelivr.net/gh/chenchu840-jpg/Shadowrocket-rules@main/apple.list | [Raw](https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/apple.list) |
+| **GITHUB.list** | https://cdn.jsdelivr.net/gh/chenchu840-jpg/Shadowrocket-rules@main/GITHUB.list | [Raw](https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/GITHUB.list) |
 | **google.list** | https://cdn.jsdelivr.net/gh/chenchu840-jpg/Shadowrocket-rules@main/google.list | [Raw](https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/google.list) |
 | **microsoft.list** | https://cdn.jsdelivr.net/gh/chenchu840-jpg/Shadowrocket-rules@main/Microsoft.list | [Raw](https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/Microsoft.list) |
 | **meta.list** | https://cdn.jsdelivr.net/gh/chenchu840-jpg/Shadowrocket-rules@main/meta.list | [Raw](https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/meta.list) |
@@ -81,4 +84,4 @@ https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/google.
 
 ---
 
-**最后更新**: 2026-09-07
+**最后更新**: 2026-12-24

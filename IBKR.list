@@ -9,6 +9,8 @@ DOMAIN,sdc1.ibllc.com
 DOMAIN,t.ibkr.com
 DOMAIN,widgets.tipranks.com
 DOMAIN,www.interactivebrokers.com
+DOMAIN,firebaseremoteconfigrealtime.googleapis.com
+DOMAIN,www.clientam.com
 DOMAIN-SUFFIX,akstat.io
 DOMAIN-SUFFIX,api.ibkr.com
 DOMAIN-SUFFIX,api.ibllc.com
@@ -40,3 +42,5 @@ DOMAIN-SUFFIX,tipranks.com
 DOMAIN-SUFFIX,web-prod.ibkr.com
 DOMAIN-SUFFIX,web.ibkr.com
 DOMAIN-KEYWORD,interactivebrokers
+DOMAIN-KEYWORD,ibllc.com
+DOMAIN-KEYWORD,ibkr.com

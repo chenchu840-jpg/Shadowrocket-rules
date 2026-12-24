@@ -70,7 +70,6 @@ DOMAIN,vos.line-scdn.net
 DOMAIN,yads.c.yimg.jp
 DOMAIN,googleads.g.doubleclick.net
 DOMAIN,ce.lijit.com
-DOMAIN,www.google.com
 DOMAIN,ib.adnxs.com
 DOMAIN,p.rfihub.com
 DOMAIN,cadmus2.script.ac
@@ -104,6 +103,15 @@ DOMAIN,tlx.3lift.com
 DOMAIN,api.w.inmobi.com
 DOMAIN,prebid.media.net
 DOMAIN,htlb.casalemedia.com
+DOMAIN,wallpapers76.com
+DOMAIN,skinbase.org
+DOMAIN,crb.kargo.com
+DOMAIN,hb-pub.ssp.cadent.com
+DOMAIN,ads.betweendigital.com
+DOMAIN,pixel-sync.sitescout.com
+DOMAIN,prebid.attekmi.co
+DOMAIN,esp.rtbhouse.com
+DOMAIN,safeframe.googlesyndication.com
 DOMAIN-SUFFIX,smaato.net
 DOMAIN-SUFFIX,target.com
 DOMAIN-SUFFIX,outbrain.com
@@ -177,5 +185,7 @@ DOMAIN-SUFFIX,stickershop.line-scdn.net
 DOMAIN-SUFFIX,taboola.com
 DOMAIN-SUFFIX,taboolanews.com
 DOMAIN-SUFFIX,today.line.me
+DOMAIN-SUFFIX,cdnwebcloud.com
 USER-AGENT,Line*
+USER-AGENT,com.apple.trustd*
 DOMAIN-WILDCARD,*safeframe.googlesyndication.com

@@ -13,7 +13,6 @@ DOMAIN,graph.facebook.com
 DOMAIN,graph.instagram.com
 DOMAIN,graph.whatsapp.com
 DOMAIN,i.instagram.com
-DOMAIN,ir-sdk.guardease.com
 DOMAIN,lookaside.facebook.com
 DOMAIN,media-lax3-2.cdn.whatsapp.net
 DOMAIN,media-sin2-1.cdn.whatsapp.net
@@ -35,6 +34,10 @@ DOMAIN,web.facebook.com
 DOMAIN,www.facebook.com
 DOMAIN,www.instagram.com
 DOMAIN,z-p42-chat-e2ee-ig.facebook.com
+DOMAIN,media3.giphy.com
+DOMAIN,www.threads.com
+DOMAIN,static.xx.fbcdn.net
+DOMAIN,whoami.akamai.net
 DOMAIN-SUFFIX,accounts.facebook.com
 DOMAIN-SUFFIX,accounts.instagram.com
 DOMAIN-SUFFIX,accountscenter.facebook.com
@@ -102,5 +105,9 @@ DOMAIN-SUFFIX,whatsapp.com
 DOMAIN-SUFFIX,whatsapp.net
 DOMAIN-SUFFIX,whatsapp.org
 USER-AGENT,*FBAN/FBIOS*
+USER-AGENT,Mozilla/*AppleWebKit/*Mobile/*[FBAN/*FBDV/*FBMD/*FBSN/*FBSV/*FBSS/*FBID/*FBLC/*FBOP/*]
+USER-AGENT,Mozilla/*AppleWebKit/*Mobile/*[FBAN/FBIOS;FBDV/*FBMD/*FBSN/iOS;FBSV/*FBSS/*FBID/phone;FBLC/en_US;FBOP/5]
 DOMAIN-WILDCARD,*netseer-ipaddr-assoc.xy.fbcdn.net
 DOMAIN-WILDCARD,*netseer-ipaddr-assoc.xz.fbcdn.net
+DOMAIN-KEYWORD,facebook
+DOMAIN-KEYWORD,instagram

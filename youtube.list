@@ -13,7 +13,6 @@ DOMAIN,creatoracademy.youtube.com
 DOMAIN,encrypted-tbn0.gstatic.com
 DOMAIN,encrypted-tbn2.gstatic.com
 DOMAIN,gaming.youtube.com
-DOMAIN,googleads.g.doubleclick.net
 DOMAIN,growth-pa.googleapis.com
 DOMAIN,help.youtube.com
 DOMAIN,i.ytimg.com
@@ -31,7 +30,6 @@ DOMAIN,r.googlevideo.com
 DOMAIN,redirector.googlevideo.com
 DOMAIN,s.youtube.com
 DOMAIN,s.ytimg.com
-DOMAIN,securepubads.g.doubleclick.net
 DOMAIN,shorts.youtube.com
 DOMAIN,signin.youtube.com
 DOMAIN,static.doubleclick.net
@@ -44,7 +42,6 @@ DOMAIN,tv.youtube.com
 DOMAIN,upload.youtube.com
 DOMAIN,video-stats.l.google.com
 DOMAIN,video.google.com
-DOMAIN,www.google.com
 DOMAIN,www.music.youtube.com
 DOMAIN,www.youtube-nocookie.com
 DOMAIN,www.youtube.com
@@ -53,6 +50,12 @@ DOMAIN,youtube.googleapis.com
 DOMAIN,youtubei.googleapis.com
 DOMAIN,ytimg.l.google.com
 DOMAIN,ytstatic.l.google.com
+DOMAIN,kw.sub-domain.workers.dev
+DOMAIN,yt3.ggpht.com
+DOMAIN,m.doubleclick.net
+DOMAIN,www.googleadservices.com
+DOMAIN,adservice.google.com
+DOMAIN,adservice.google.com.hk
 DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,ggpht.com
 DOMAIN-SUFFIX,googleadservices.com
@@ -71,8 +74,15 @@ DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,ytimg.com
 DOMAIN-SUFFIX,ytmusic.com
 DOMAIN-SUFFIX,ytstatic.com
+DOMAIN-SUFFIX,youtubei.googleapis.com
+USER-AGENT,com.google.ios.youtubemusic*
+USER-AGENT,com.google.ios.youtube*
+USER-AGENT,YouTube*
 DOMAIN-WILDCARD,*.googlevideo.com
 DOMAIN-WILDCARD,i*.ytimg.com
-DOMAIN-WILDCARD,lh*.googleusercontent.com
 DOMAIN-WILDCARD,yt*.ggpht.com
 DOMAIN-WILDCARD,yt*.googleusercontent.com
+DOMAIN-KEYWORD,youtube
+DOMAIN-KEYWORD,googlevideo
+DOMAIN-KEYWORD,youtubei
+DOMAIN-KEYWORD,ggpht.com

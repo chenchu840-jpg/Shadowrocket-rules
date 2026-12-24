@@ -10,6 +10,8 @@ DOMAIN,rumt-sg.com
 DOMAIN,tam.cdn-go.cn
 DOMAIN,tiance.wpscdn.cn
 DOMAIN,vasvip-pub.wpscdn.cn
+DOMAIN,jylcpxrv.r.eu-west-2.awstrack.me
+DOMAIN,89bg67.cdn-settings.appsflyersdk.com
 DOMAIN-SUFFIX,account.kdocs.cn
 DOMAIN-SUFFIX,clouddoc.wps.cn
 DOMAIN-SUFFIX,docer.com
@@ -27,3 +29,6 @@ DOMAIN-SUFFIX,wps.cn
 DOMAIN-SUFFIX,wps.com
 DOMAIN-SUFFIX,wpscdn.cn
 DOMAIN-SUFFIX,wpscdn.com
+DOMAIN-KEYWORD,wps.com
+DOMAIN-KEYWORD,wpscdn.cn
+DOMAIN-KEYWORD,wpscdn.com

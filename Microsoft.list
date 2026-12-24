@@ -93,3 +93,8 @@ DOMAIN-SUFFIX,teams.live.com
 DOMAIN-SUFFIX,teams.microsoft.com
 DOMAIN-SUFFIX,wns.windows.com
 USER-AGENT,Bing*
+DOMAIN-KEYWORD,teams
+DOMAIN-KEYWORD,microsoft
+DOMAIN-KEYWORD,officeapps
+DOMAIN-KEYWORD,office.com
+DOMAIN-KEYWORD,skype.com

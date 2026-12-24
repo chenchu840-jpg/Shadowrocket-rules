@@ -30,6 +30,9 @@ DOMAIN,www.recaptcha.net
 DOMAIN,www.reddit.com
 DOMAIN,www.redditstatic.com
 DOMAIN,www.shopify.com
+DOMAIN,tpr0m7.inapps.appsflyersdk.com
+DOMAIN,www.idvynso.com
+DOMAIN,anthropic.com
 DOMAIN-SUFFIX,appsflyer.com
 DOMAIN-SUFFIX,branch.io
 DOMAIN-SUFFIX,devvit.net
@@ -45,3 +48,5 @@ DOMAIN-SUFFIX,reddituploads.com
 DOMAIN-SUFFIX,sng.link
 USER-AGENT,Reddit*
 DOMAIN-KEYWORD,reddit
+DOMAIN-KEYWORD,redd.it
+DOMAIN-KEYWORD,reddit.com

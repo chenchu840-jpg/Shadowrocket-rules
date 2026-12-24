@@ -1,3 +1,6 @@
+IP-CIDR,20.168.48.117/32,no-resolve
+IP-CIDR,40.118.236.137/32,no-resolve
+IP-ASN,8075,no-resolve
 DOMAIN,chatgpt.com
 DOMAIN,chat.openai.com
 DOMAIN,ios.chat.openai.com
@@ -53,6 +56,15 @@ DOMAIN,sdmntprwestus3.oaiusercontent.com
 DOMAIN,humb.apple.com
 DOMAIN,register.appattest.apple.com
 DOMAIN,example.com
+DOMAIN,player.vimeo.com
+DOMAIN,images.ctfassets.net
+DOMAIN,lensflare.vimeo.com
+DOMAIN,f.vimeocdn.com
+DOMAIN,vimeo.com
+DOMAIN,i.vimeocdn.com
+DOMAIN,arclight.vimeo.com
+DOMAIN,use1-turn.fpjs.io
+DOMAIN,production.plaid.com
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,oaiusercontent.com
@@ -78,5 +90,7 @@ DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,chatgpt.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,openaicom.imgix.net
+USER-AGENT,ChatGPT*
+USER-AGENT,OpenAI*
 DOMAIN-KEYWORD,chatgpt
 DOMAIN-KEYWORD,openai
