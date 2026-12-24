@@ -2,7 +2,7 @@
 
 ## 🔗 所有规则文件的 Raw 链接
 
-[查看 RULE-SET.conf 引用示例](RULE-SET.conf)。片段包含两个仓库的策略绑定和优先匹配的例外。沿用已有的订阅地址时，无需重复添加。
+[查看 RULE-SET.conf 引用示例](RULE-SET.conf)。片段包含两个仓库的策略绑定和优先匹配的例外。微信和 QQ 共用 `WECHAT.list`。旧地址的文件名需要改为全大写的 `WECHAT`，扩展名仍为小写。
 
 ### 📥 直接复制使用
 
@@ -13,7 +13,7 @@ https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/GITHUB.
 https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/google.list
 https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/meta.list
 https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/Microsoft.list
-https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/wechat.list
+https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/WECHAT.list
 https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/youtube.list
 https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/tiktok.list
 https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/K.list
@@ -37,7 +37,7 @@ https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/x.list
 | google.list | https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/google.list |
 | meta.list | https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/meta.list |
 | Microsoft.list | https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/Microsoft.list |
-| wechat.list | https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/wechat.list |
+| WECHAT.list | https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/WECHAT.list |
 | youtube.list | https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/youtube.list |
 | tiktok.list | https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/tiktok.list |
 | K.list | https://raw.githubusercontent.com/chenchu840-jpg/Shadowrocket-rules/main/K.list |
