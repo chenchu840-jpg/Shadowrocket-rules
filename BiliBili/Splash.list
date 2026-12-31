@@ -1,0 +1,4 @@
+# 哔哩哔哩开屏广告 · Shadowrocket
+# 在主配置中用 RULE-SET 引用，策略为 REJECT-DICT，放在 B 站直连规则之前。
+# HTTPS 解密主机名为 app.bilibili.com 和 app.biliapi.net。
+URL-REGEX,^https?://app\.(?:bilibili\.com|biliapi\.net)/x/v2/splash/(?:brand/list|event/list2|list|show)/?(?:\?|$)
