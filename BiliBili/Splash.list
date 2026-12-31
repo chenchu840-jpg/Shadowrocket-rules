@@ -1,4 +1,8 @@
 # 哔哩哔哩开屏广告 · Shadowrocket
-# 在主配置中用 RULE-SET 引用，策略为 REJECT-DICT，放在 B 站直连规则之前。
-# HTTPS 解密主机名为 app.bilibili.com 和 app.biliapi.net。
-URL-REGEX,^https?://app\.(?:bilibili\.com|biliapi\.net)/x/v2/splash/(?:brand/list|event/list2|list|show)/?(?:\?|$)
+# 在主配置中用 RULE-SET 引用，策略为 REJECT-DICT，放在所有 B 站直连规则之前。
+# HTTPS 解密主机名为 app.bilibili.com, app.biliapi.net, app.biliapi.com
+# 仅匹配开屏接口，保留普通首页、搜索、登录与播放请求。
+URL-REGEX,^https?://app\.(?:bilibili\.com|biliapi\.(?:net|com))(?::(?:443|80))?/x/v2/splash/(?:brand/list|event/list2?|list|show)/?(?:\?|$)
+URL-REGEX,^https?://app\.(?:bilibili\.com|biliapi\.(?:net|com))(?::(?:443|80))?/x/v2/index/splash/?(?:\?|$)
+# 只拦截文件名带开屏标记的明文素材，不对视频域名整体拦截或解密。
+URL-REGEX,^http://upos-sz-static\.bilivideo\.com(?::80)?/ssaxcode/[A-Za-z0-9_]{2}/[A-Za-z0-9_]{2}/[A-Za-z0-9_]{32}-1-SPLASH(?:[.?\-_/]|$)
